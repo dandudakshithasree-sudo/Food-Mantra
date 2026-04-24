@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Mantra – The Art of Cooking</title>
+  <link rel="stylesheet" href="index.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo">🍜 Food Mantra</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#learn">Learn</a></li>
+        <li><a href="#recipes">Recipes</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#hero" onclick="closeMobileNav()">Home</a></li>
+      <li><a href="#learn" onclick="closeMobileNav()">Learn</a></li>
+      <li><a href="#recipes" onclick="closeMobileNav()">Recipes</a></li>
+      <li><a href="#tips" onclick="closeMobileNav()">Tips</a></li>
+      <li><a href="#contact" onclick="closeMobileNav()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-tag fade-in">✦ The Art of Cooking</span>
+      <h1 class="fade-in delay-1">Every Meal is a<br/><em>Mantra</em></h1>
+      <p class="hero-sub fade-in delay-2">Discover recipes, master techniques, and cook with intention. From ingredients to plating — your culinary journey starts here.</p>
+      <div class="hero-btns fade-in delay-3">
+        <a href="#recipes" class="btn btn-primary">Explore Recipes</a>
+        <a href="#learn" class="btn btn-outline">How to Cook</a>
+      </div>
+    </div>
+    <div class="hero-scroll">↓ scroll to explore</div>
+  </section>
+
+  <!-- STATS BAND -->
+  <section class="stats-band">
+    <div class="stat"><span class="stat-num" data-target="120">0</span><span>Recipes</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num" data-target="8">0</span><span>Cuisines</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num" data-target="40">0</span><span>Techniques</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num" data-target="15000">0</span><span>Learners</span></div>
+  </section>
+
+  <!-- LEARN SECTION -->
+  <section id="learn">
+    <div class="section-label">✦ Foundation</div>
+    <h2 class="section-title">How to <em>Learn</em> Cooking</h2>
+    <p class="section-sub">Cooking is a skill, a science, and an art. Here's how to approach it with the right mindset.</p>
+
+    <div class="learn-grid">
+      <div class="learn-card reveal" style="--i:0">
+        <div class="learn-icon">🎯</div>
+        <h3>Start with Basics</h3>
+        <p>Knife skills, heat control, and mise en place form the foundation. Master chopping, dicing, and julienning before moving to complex dishes.</p>
+        <ul>
+          <li>Chef's knife grip & safety</li>
+          <li>Understanding heat levels</li>
+          <li>Organizing ingredients first</li>
+        </ul>
+      </div>
+      <div class="learn-card reveal" style="--i:1">
+        <div class="learn-icon">🔥</div>
+        <h3>Understand Heat</h3>
+        <p>Sauté, simmer, boil, roast, bake — each technique changes flavor and texture. Knowing when to use high or low heat is everything.</p>
+        <ul>
+          <li>Maillard reaction & browning</li>
+          <li>When to cover the pan</li>
+          <li>Resting cooked meats</li>
+        </ul>
+      </div>
+      <div class="learn-card reveal" style="--i:2">
+        <div class="learn-icon">🧂</div>
+        <h3>Season with Purpose</h3>
+        <p>Salt doesn't just make food salty — it enhances every other flavor. Learn when and how to season at each stage of cooking.</p>
+        <ul>
+          <li>Salt early vs. salt late</li>
+          <li>Balancing acid & fat</li>
+          <li>Layering spices</li>
+        </ul>
+      </div>
+      <div class="learn-card reveal" style="--i:3">
+        <div class="learn-icon">📖</div>
+        <h3>Read the Recipe</h3>
+        <p>Read the entire recipe before starting. Understand the timeline, identify prep steps, and gather all ingredients before cooking begins.</p>
+        <ul>
+          <li>Pre-measure everything</li>
+          <li>Understand timing blocks</li>
+          <li>Adjust for substitutions</li>
+        </ul>
+      </div>
+      <div class="learn-card reveal" style="--i:4">
+        <div class="learn-icon">🔁</div>
+        <h3>Practice Repetition</h3>
+        <p>Cook the same dish multiple times. Each iteration reveals a new nuance. Repetition builds muscle memory and instinct.</p>
+        <ul>
+          <li>Cook one dish weekly</li>
+          <li>Note what changed</li>
+          <li>Experiment with one variable</li>
+        </ul>
+      </div>
+      <div class="learn-card reveal" style="--i:5">
+        <div class="learn-icon">🌍</div>
+        <h3>Explore Cuisines</h3>
+        <p>Each world cuisine teaches different flavor principles. Indian spicing, French technique, Japanese umami — all expand your cooking vocabulary.</p>
+        <ul>
+          <li>Pick one cuisine monthly</li>
+          <li>Source authentic ingredients</li>
+          <li>Watch regional cooking videos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECIPES SECTION -->
+  <section id="recipes">
+    <div class="section-label">✦ Cook</div>
+    <h2 class="section-title">Featured <em>Recipes</em></h2>
+    <p class="section-sub">Step-by-step guides with ingredients, methods, and secrets from real cooks.</p>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs">
+      <button class="tab active" data-filter="all">All</button>
+      <button class="tab" data-filter="vegetarian">Vegetarian</button>
+      <button class="tab" data-filter="non-veg">Non-Veg</button>
+      <button class="tab" data-filter="quick">Quick &lt; 30 min</button>
+      <button class="tab" data-filter="dessert">Desserts</button>
+    </div>
+
+    <div class="recipes-grid" id="recipesGrid">
+
+      <div class="recipe-card reveal" data-category="vegetarian">
+        <div class="recipe-img" style="background:#f0b429;">🍛</div>
+        <div class="recipe-body">
+          <span class="recipe-tag veg">Vegetarian</span>
+          <h3>Dal Makhani</h3>
+          <p>Slow-cooked black lentils simmered in butter, cream, and spices for hours. A north Indian classic.</p>
+          <div class="recipe-meta"><span>⏱ 4 hrs</span><span>🍽 4 servings</span><span>⭐ 4.9</span></div>
+          <button class="btn-recipe" onclick="openModal('dal')">View Recipe</button>
+        </div>
+      </div>
+
+      <div class="recipe-card reveal" data-category="non-veg">
+        <div class="recipe-img" style="background:#e07b54;">🍗</div>
+        <div class="recipe-body">
+          <span class="recipe-tag non-veg">Non-Veg</span>
+          <h3>Butter Chicken</h3>
+          <p>Juicy tandoori chicken tossed in a velvety tomato-butter gravy. The dish that conquered the world.</p>
+          <div class="recipe-meta"><span>⏱ 1.5 hrs</span><span>🍽 4 servings</span><span>⭐ 5.0</span></div>
+          <button class="btn-recipe" onclick="openModal('butter')">View Recipe</button>
+        </div>
+      </div>
+
+      <div class="recipe-card reveal" data-category="quick vegetarian">
+        <div class="recipe-img" style="background:#6db35a;">🥗</div>
+        <div class="recipe-body">
+          <span class="recipe-tag veg">Quick</span>
+          <h3>Avocado Toast</h3>
+          <p>Creamy mashed avocado on toasted sourdough with lemon, chili flakes, and flaky sea salt.</p>
+          <div class="recipe-meta"><span>⏱ 10 min</span><span>🍽 2 servings</span><span>⭐ 4.7</span></div>
+          <button class="btn-recipe" onclick="openModal('avocado')">View Recipe</button>
+        </div>
+      </div>
+
+      <div class="recipe-card reveal" data-category="dessert">
+        <div class="recipe-img" style="background:#c9784c;">🍮</div>
+        <div class="recipe-body">
+          <span class="recipe-tag dessert">Dessert</span>
+          <h3>Gulab Jamun</h3>
+          <p>Soft milk-solid dumplings fried golden and soaked in rose-cardamom syrup. Indian sweetness perfected.</p>
+          <div class="recipe-meta"><span>⏱ 45 min</span><span>🍽 20 pieces</span><span>⭐ 4.8</span></div>
+          <button class="btn-recipe" onclick="openModal('gulab')">View Recipe</button>
+        </div>
+      </div>
+
+      <div class="recipe-card reveal" data-category="quick non-veg">
+        <div class="recipe-img" style="background:#4a90d9;">🍜</div>
+        <div class="recipe-body">
+          <span class="recipe-tag non-veg">Quick</span>
+          <h3>Egg Fried Rice</h3>
+          <p>Day-old rice stir-fried with eggs, vegetables, soy sauce, and sesame oil in a screaming hot wok.</p>
+          <div class="recipe-meta"><span>⏱ 20 min</span><span>🍽 3 servings</span><span>⭐ 4.6</span></div>
+          <button class="btn-recipe" onclick="openModal('rice')">View Recipe</button>
+        </div>
+      </div>
+
+      <div class="recipe-card reveal" data-category="vegetarian dessert">
+        <div class="recipe-img" style="background:#b08968;">🍫</div>
+        <div class="recipe-body">
+          <span class="recipe-tag dessert">Dessert</span>
+          <h3>Chocolate Lava Cake</h3>
+          <p>Warm dark chocolate cake with a molten center. Only 5 ingredients and 12 minutes in the oven.</p>
+          <div class="recipe-meta"><span>⏱ 20 min</span><span>🍽 4 servings</span><span>⭐ 4.9</span></div>
+          <button class="btn-recipe" onclick="openModal('lava')">View Recipe</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TIPS SECTION -->
+  <section id="tips">
+    <div class="section-label">✦ Wisdom</div>
+    <h2 class="section-title">Pro Cooking <em>Tips</em></h2>
+    <div class="tips-container">
+      <div class="tip-card reveal">
+        <span class="tip-num">01</span>
+        <div>
+          <h4>Room Temperature Ingredients</h4>
+          <p>Eggs, butter, and dairy should always be at room temp before baking. Cold fat won't emulsify, cold eggs won't beat well.</p>
+        </div>
+      </div>
+      <div class="tip-card reveal">
+        <span class="tip-num">02</span>
+        <div>
+          <h4>Don't Crowd the Pan</h4>
+          <p>Overcrowding drops pan temperature and creates steam instead of sear. Cook in batches for a proper Maillard crust.</p>
+        </div>
+      </div>
+      <div class="tip-card reveal">
+        <span class="tip-num">03</span>
+        <div>
+          <h4>Taste As You Go</h4>
+          <p>Professional chefs taste at every stage. Season early, adjust throughout, and do a final taste check before plating.</p>
+        </div>
+      </div>
+      <div class="tip-card reveal">
+        <span class="tip-num">04</span>
+        <div>
+          <h4>Let Meat Rest</h4>
+          <p>After cooking, rest meat for 5-10 minutes. The juices redistribute, keeping every bite moist instead of running out.</p>
+        </div>
+      </div>
+      <div class="tip-card reveal">
+        <span class="tip-num">05</span>
+        <div>
+          <h4>Use Pasta Water</h4>
+          <p>Starchy pasta water is liquid gold for sauces. Add 1-2 ladles to bind sauce to pasta and create silky texture.</p>
+        </div>
+      </div>
+      <div class="tip-card reveal">
+        <span class="tip-num">06</span>
+        <div>
+          <h4>Acid Brightens Everything</h4>
+          <p>A squeeze of lemon or splash of vinegar at the end lifts any dish. Acid is the secret weapon of restaurant cooking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENT GUIDE -->
+  <section id="ingredients">
+    <div class="section-label">✦ Pantry</div>
+    <h2 class="section-title">Essential <em>Ingredients</em></h2>
+    <p class="section-sub">Build your kitchen pantry with these fundamentals that unlock hundreds of recipes.</p>
+    <div class="ingredient-grid">
+      <div class="ing-item reveal"><span>🧄</span><p>Garlic</p></div>
+      <div class="ing-item reveal"><span>🧅</span><p>Onion</p></div>
+      <div class="ing-item reveal"><span>🫚</span><p>Olive Oil</p></div>
+      <div class="ing-item reveal"><span>🧂</span><p>Sea Salt</p></div>
+      <div class="ing-item reveal"><span>🌶️</span><p>Chili</p></div>
+      <div class="ing-item reveal"><span>🍅</span><p>Tomatoes</p></div>
+      <div class="ing-item reveal"><span>🥚</span><p>Eggs</p></div>
+      <div class="ing-item reveal"><span>🧈</span><p>Butter</p></div>
+      <div class="ing-item reveal"><span>🌿</span><p>Fresh Herbs</p></div>
+      <div class="ing-item reveal"><span>🫙</span><p>Soy Sauce</p></div>
+      <div class="ing-item reveal"><span>🍋</span><p>Lemon</p></div>
+      <div class="ing-item reveal"><span>🌾</span><p>Flour</p></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">✦ Connect</div>
+    <h2 class="section-title">Share Your <em>Kitchen Story</em></h2>
+    <p class="section-sub">Have a recipe to share? A question about technique? Reach out to the Food Mantra community.</p>
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <input type="text" id="fname" placeholder="Your Name" required />
+        <input type="email" id="femail" placeholder="Your Email" required />
+      </div>
+      <select id="fsubject">
+        <option value="" disabled selected>What's this about?</option>
+        <option>Share a Recipe</option>
+        <option>Cooking Technique Question</option>
+        <option>Ingredient Substitution</option>
+        <option>General Feedback</option>
+      </select>
+      <textarea id="fmessage" rows="5" placeholder="Your message..."></textarea>
+      <button type="submit" class="btn btn-primary">Send Message 🍴</button>
+      <p class="form-success" id="formSuccess">✅ Message sent! We'll reply within 24 hours.</p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">🍜 Food Mantra</div>
+      <p>Cook with love. Eat with intention. Share always.</p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#learn">Learn</a>
+        <a href="#recipes">Recipes</a>
+        <a href="#tips">Tips</a>
+      </div>
+      <p class="footer-copy">© 2025 Food Mantra. Made with ❤️ and a lot of butter.</p>
+    </div>
+  </footer>
+
+  <!-- RECIPE MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+    <div class="modal" onclick="event.stopPropagation()" id="recipeModal">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
